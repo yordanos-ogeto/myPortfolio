@@ -1,33 +1,17 @@
-# Yordanos Ogeto — Azure Data Engineer Portfolio
+# Azure Data Engineer Portfolio — light navy / blue
 
-A modern, responsive portfolio website built with plain HTML and CSS for free GitHub Pages hosting.
+## Publish update to your existing GitHub Pages site
+1. Open https://github.com/yordanos-ogeto/myPortfolio
+2. Upload the updated `index.html`, `styles.css`, and `.nojekyll` to the repository root, replacing the old versions. Commit changes.
+3. Wait for GitHub Pages deployment, then visit https://yordanos-ogeto.github.io/myPortfolio/ and hard-refresh (Ctrl+Shift+R).
 
-## Preview locally
+## Add your photo
+Put your professional portrait in the repository root as `profile.jpg`. The site will show the initials YO until a photo is uploaded.
 
-Open `index.html` in Chrome or Microsoft Edge. No software installation is required.
+## Add your LinkedIn profile
+The LinkedIn URL shared earlier was `https://www.linkedin.com/feed/`, which is not a personal profile.
+Find your personal profile URL in LinkedIn → Me → View Profile → copy address.
+In `index.html`, replace `href="#linkedin-note"` with `href="https://www.linkedin.com/in/YOUR-PROFILE/"` and change `Add your profile URL` to `View LinkedIn profile`. Remove the paragraph with `id="linkedin-note"` if desired.
 
-## Publish on GitHub Pages
-
-1. Create a GitHub account at https://github.com/signup if you do not have one.
-2. Create a **public** repository named `YOUR_USERNAME.github.io` (replace YOUR_USERNAME with your actual GitHub username).
-3. Choose **Add file → Upload files**, then upload `index.html`, `styles.css`, and `.nojekyll` from this folder. Commit the files to `main`.
-4. Open **Settings → Pages**.
-5. Under **Build and deployment**, choose **Deploy from a branch**; select **main** and **/(root)**, then **Save**.
-6. Wait a few minutes, then visit `https://YOUR_USERNAME.github.io`.
-
-Official instructions: https://docs.github.com/en/pages/quickstart
-
-## Customize before publishing
-
-- Update email/contact information in `index.html` if needed.
-- Add your GitHub and LinkedIn profile links once you have them.
-- To link a public resume, upload a privacy-reviewed PDF (e.g. `resume.pdf`) and add `<a href="resume.pdf">Download resume</a>`.
-- To showcase project code, create a separate GitHub repository for your Azure project and link it from the featured project section.
-- Do **not** upload credentials, connection strings, private data, or screenshots showing sensitive information.
-- The project has no fabricated metrics. Only include performance numbers you can verify.
-
-## Files
-
-- `index.html` — website content
-- `styles.css` — responsive dark-navy styling
-- `.nojekyll` — static publishing compatibility
+## Branding
+White, light navy and Azure blue; motto: “Sell the problem you solve, not the product.”
